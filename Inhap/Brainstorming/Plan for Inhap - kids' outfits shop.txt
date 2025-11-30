@@ -1,0 +1,32 @@
+Plan for Inhap - kids' outfits shop. (Making e-commerce web based app).
+
+
+User side :
+1. Being able to see products and choosing them.
+2. Products should have : size , color.
+3. Photos of products .
+4. Price of products.
+5. Being able to review a product AFTER it is bought .
+6. To set location for getting product delivered . 
+7. Authentication page : sign up , log in. Sign up and log in  via +998(uz) numbers. 
+8. Status about delivery : being packed , on the way , you can take it from uzpost near you . Alternatively , we could use UzPost for delivery , make contract with them , demand discount as we may use their service often and in bulk
+9. History about purchases .
+10. Being able to add HUMO card , UZCARD and being able to pay with them (I could add external function for this ) 
+11. Location : map of nearby UzPost offices to make their delivery as close as we can .
+12. Add filters for size, color, price, popularity. Without them, browsing could feel clunky once you have many items.
+
+Admin page :
+1. Adding new items , editing new items : price , discount , sizes , available/out of stock status , adding colors of items in app . 
+2. Adding , editing , deleting SALES page . 
+3. Analytics / Dashboard
+Track popular products, sales per day/week/month, and stock warnings. Even a small chart/dashboard is huge for decision-making.
+
+Customer support team :
+1. Setting status for items that being delivered .
+2. Online chat via telegram between cutomer and customer support members (external function).
+3. Refund - product is broken , torn and etc . 
+
+
+
+MVP for Inhap:
+My MVP covers : For admin side : adding,editing,deleting products . For user side : choosing color , size of a product , reading reviews, putting it into cart , buying it . For customer support -> redirecting to telegram account that belongs to Inhap customer service .

@@ -1,0 +1,77 @@
+Phase 1: Core Backend & Database (Foundation)
+
+1️⃣ Set up PostgreSQL database
+
+Tables:
+
+Users → id, phone_number, name, password_hash
+
+Products → id, name, description, price, sizes, colors, image_url
+
+Reviews → id, user_id, product_id, rating, comment
+
+Orders → id, user_id, status
+
+OrderItems → id, order_id, product_id, size, color, quantity
+
+Don’t worry about payments or delivery yet. Focus on product storage and order skeleton.
+
+Users : id (unique) , name (we dont care if names are not unique ) , phone number(SHOULD BE UNIQUE/ NOT RE-USED ), password (should match password that is sent via telegram).
+
+Products : id (unique ) , name ( can be reused/repeated) , description ( can be repeated or reused) , price (no need for being unique) , sizes (no need for being unique ) , colors (no need for being unique) , image_url (SHOULD BE UNIQUE).
+
+Reviews: id(unique) , user_id (unique, exported from users table) , product_id(unique,exported from products table) , rating (from 1 to 5 ) , comment (up to 150 characters).
+
+Orders: id(unique) , user_id(unique, exported from users table), status(waiting for payment , being packed , on the way , in pick up point , being late ).
+
+Order_Items : id (unique) , order_id , product_id , size , color , quantity .
+
+What about cart table ? I think I would not store it in main DB and I think storing it in app's cart would be better . And I think we should add favourites DB later after MVP gets approved 
+
+2️⃣ Create C# backend API
+
+Build basic CRUD endpoints for products (add, edit, delete, get list, get details)
+
+Endpoint for reviews (optional for now: just get reviews)
+
+Endpoint for creating an order (cart → order skeleton)
+
+3️⃣ Test API with Postman / Swagger
+
+Make sure you can create a product, fetch products, and create an order before touching the frontend.
+
+Phase 2: Admin Frontend (Flutter)
+
+1️⃣ Build simple admin panel
+
+Page to add/edit/delete products
+
+Upload images → save URL in backend (for MVP, local folder first, cloud later)
+
+2️⃣ Connect to C# backend
+
+Admin panel calls your API endpoints
+
+Make sure product list updates live
+
+Once this works, you already have a mini admin + backend MVP running.
+
+Phase 3: User Frontend (Flutter)
+
+1️⃣ Product listing page
+
+Display products with image, price, sizes, colors
+
+Users can select size/color and add to cart
+
+2️⃣ Cart & checkout flow (dummy)
+
+User adds products → creates order (no real payment yet, just mark “purchased”)
+
+3️⃣ Reviews page
+
+Display reviews per product
+
+4️⃣ Customer support button
+
+Redirect to Telegram chat
